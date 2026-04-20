@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans KR", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #001F3F;
+  --color-secondary: #87CEEB;
+  --color-accent: #D4AF37;
+  --color-brand-gray: #F8FAFC;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-stone-900 bg-white antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border-b border-white/20;
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+  }
+}
